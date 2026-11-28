@@ -1,0 +1,12 @@
+
+{
+  "app_name": "JWS ORCH",
+  "package_name": "com.orch.jws",
+  "version_code": 23,
+  "version_name": "1.0-ORCH",
+  "minimum_supported_version": 23,
+  "apk_url": "",
+  "sha256": "",
+  "release_notes": "Initial release",
+  "force_update": false
+}
