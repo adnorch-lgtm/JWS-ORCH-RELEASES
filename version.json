@@ -6,7 +6,7 @@
   "version_name": "1.0.1-ORCH",
   "minimum_supported_version": 23,
   "apk_url": "https://github.com/adnorch-lgtm/JWS-ORCH-RELEASES/releases/download/v1.0.1-ORCH/JWS-ORCH-1.0.1-ORCH.apk",
-  "sha256": "1d90e52f6f852bd3885e0c9a16b8ca2c7bbe7f59cf71a44a988cee0bbf76c7a6",
+  "sha256": "d2178ad184aea8fbfbda2be6a26c9b347cc33ba63e0829f958ccd2c1c01c6bcc",
   "release_notes": "JWS ORCH 1.0.1-ORCH - Interface improvements and refinements.",
   "force_update": false
 }
